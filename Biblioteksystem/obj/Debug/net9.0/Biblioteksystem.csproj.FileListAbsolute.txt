@@ -1,0 +1,14 @@
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\bin\Debug\net9.0\Biblioteksystem.exe
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\bin\Debug\net9.0\Biblioteksystem.deps.json
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\bin\Debug\net9.0\Biblioteksystem.runtimeconfig.json
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\bin\Debug\net9.0\Biblioteksystem.dll
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\bin\Debug\net9.0\Biblioteksystem.pdb
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\obj\Debug\net9.0\Biblioteksystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\obj\Debug\net9.0\Biblioteksystem.AssemblyInfoInputs.cache
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\obj\Debug\net9.0\Biblioteksystem.AssemblyInfo.cs
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\obj\Debug\net9.0\Biblioteksystem.csproj.CoreCompileInputs.cache
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\obj\Debug\net9.0\Biblioteksystem.dll
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\obj\Debug\net9.0\refint\Biblioteksystem.dll
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\obj\Debug\net9.0\Biblioteksystem.pdb
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\obj\Debug\net9.0\Biblioteksystem.genruntimeconfig.cache
+C:\Users\filiz\Desktop\c#bibliotek\Biblioteksystem\obj\Debug\net9.0\ref\Biblioteksystem.dll
