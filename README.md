@@ -77,6 +77,14 @@ Applikasjonen håndterer ulike typer medier (bøker m.m.), forskjellige brukerro
 - `ErForsinket()`
 
 ---
+## 🤖 Bruk av AI
+Jeg har brukt ChatGPT som støtte underveis til:
+- å forstå kravspesifikasjonen og planlegge klassestruktur (Media/Bruker/Utlån/Bibliotek)
+- å få forklaringer på OOP-konsepter (arv, abstraksjon, innkapsling)
+- å feilsøke kompilasjonsfeil og forbedre logikk i metoder (lån/innlevering)
+- å formulere README og enkel meny i Program.cs
+
+All kode er skrevet, gjennomgått og testet av meg, og jeg kan forklare løsningene jeg har valgt.
 
 ## 🔐 Tilgangskontroll
 Kun brukere av typen `Ansatt` kan legge til nye medier i systemet.  
