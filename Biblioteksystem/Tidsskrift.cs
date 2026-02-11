@@ -8,18 +8,24 @@ namespace BibliotekSystem;
 
 
 
-
+/// <summary>
+/// Tidsskrift-klassen representerer et tidsskrift i biblioteket.
+/// </summary>
 
 public class Tidsskrift: Media
 {
    public int Utgavenummer {get; set;} 
-   public string Måned {get; set;} 
+   public string Måned {get; set;}= "";
 
 
 
+/// <summary>
+/// Tidsskrifter har en standard laneperieode på 3 dager.
+/// </summary>
 
-public Tidsskrift (string tittel, int publiseringsår , int utgavenummer ,string måned ):base 
-(tittel,publiseringsår ,3 )
+public Tidsskrift (string tittel, int publiseringsår , int utgavenummer ,string måned )
+ :base (tittel,publiseringsår ,3 )
+
     {
         
  Utgavenummer = utgavenummer;
@@ -28,10 +34,13 @@ public Tidsskrift (string tittel, int publiseringsår , int utgavenummer ,string
     }
 
 
+/// <summary>
+/// Viser informasjon om tidsskriftet.
+/// </summary>
+  public override void VisInfo()
+{
+    Console.WriteLine($"[{MediaID}] Tidsskrift: '{Tittel}' - Utgave {Utgavenummer}, {Måned} {Publiseringsår}");
+}
 
-    public override void VisInfo()
-    {
-Console.WriteLine($"[Tidsskrift] {Tittel} ({Publiseringsår}) - Utgave {Utgavenummer}, {Måned}");
-    }
 
 }

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\filiz\\Desktop\\c#bibliotek\\Biblioteksystem\\Biblioteksystem.csproj": {}
+    "C:\\Users\\filiz\\Desktop\\c#bibliotek\\biblioteksystem\\Biblioteksystem.csproj": {}
   },
   "projects": {
-    "C:\\Users\\filiz\\Desktop\\c#bibliotek\\Biblioteksystem\\Biblioteksystem.csproj": {
+    "C:\\Users\\filiz\\Desktop\\c#bibliotek\\biblioteksystem\\Biblioteksystem.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\filiz\\Desktop\\c#bibliotek\\Biblioteksystem\\Biblioteksystem.csproj",
+        "projectUniqueName": "C:\\Users\\filiz\\Desktop\\c#bibliotek\\biblioteksystem\\Biblioteksystem.csproj",
         "projectName": "Biblioteksystem",
-        "projectPath": "C:\\Users\\filiz\\Desktop\\c#bibliotek\\Biblioteksystem\\Biblioteksystem.csproj",
+        "projectPath": "C:\\Users\\filiz\\Desktop\\c#bibliotek\\biblioteksystem\\Biblioteksystem.csproj",
         "packagesPath": "C:\\Users\\filiz\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\filiz\\Desktop\\c#bibliotek\\Biblioteksystem\\obj\\",
+        "outputPath": "C:\\Users\\filiz\\Desktop\\c#bibliotek\\biblioteksystem\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
